@@ -1,0 +1,6 @@
+{
+    "contexto.ignore": [],
+    "contexto.explicitIncludes": [
+        "index.html"
+    ]
+}
